@@ -1,3 +1,5 @@
+
+
 ## [Progress](https://github.com/bykaii/NOTE/issues/28) Language is Chinese.
 > Notice: This is a backup configuration for me, please do not use it directly.This is a dual system configuration, please delete unwanted files as needed, such as `Microsoft`.
 ## Device
@@ -30,7 +32,7 @@ Misc:
 - Root folder has the version of Hackintosh (10.14.2 or later - Mojave. Now is 10.14.4)
 
 Then, inside each folder:
-- EFI/CLOVER: Clover EFI files (with kexts, configs, patches, etc.)
+- CLOVER: Clover EFI files (with kexts, configs, patches, etc.)
 - Library/Extensions: Has the kext files that needs to be put in your Library/Extensions folder
 - patches: Has the used SSDT/DSDT patches for this version
 
